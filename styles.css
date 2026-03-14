@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600;700&display=swap');
+
+body {
+    font-family: 'Fira Code', monospace;
+    background-color: #0B0E11;
+}
+
+/* Glassmorphism Styles */
+.glassmorphism {
+    background: rgba(11, 14, 17, 0.75);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}
+
+.glass-card {
+    background: rgba(26, 32, 44, 0.6);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(0, 255, 65, 0.15);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease;
+}
+
+.glass-card:hover {
+    border-color: rgba(0, 255, 65, 0.5);
+    box-shadow: 0 0 20px rgba(0, 255, 65, 0.15);
+    transform: translateY(-2px);
+}
+
+/* Custom Scrollbar for Terminal aesthetic */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0B0E11;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #1A202C;
+    border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #00FF41;
+}
+
+/* Glow Utilities */
+.text-glow-green {
+    text-shadow: 0 0 8px rgba(0, 255, 65, 0.6);
+}
+
+.text-glow-red {
+    text-shadow: 0 0 8px rgba(255, 59, 48, 0.6);
+}
+
+/* Animations */
+@keyframes marquee {
+    0% { transform: translateX(100%); }
+    100% { transform: translateX(-100%); }
+}
+
+.animate-marquee {
+    display: inline-block;
+    animation: marquee 25s linear infinite;
+}
+
+.nav-link.active {
+    border-right-color: #00FF41;
+    background: linear-gradient(90deg, transparent 0%, rgba(0, 255, 65, 0.1) 100%);
+}
